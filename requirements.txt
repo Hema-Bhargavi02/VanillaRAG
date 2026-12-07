@@ -1,0 +1,10 @@
+# requirements.txt — Python dependencies for the Vanilla RAG pipeline (Python 3.11)
+google-genai>=1.0        # Gemini SDK: LLM generation + embeddings
+pymupdf>=1.24            # PDF structural parsing (fonts, blocks, tables, pages)
+numpy>=1.26              # vector index (cosine similarity via matrix product)
+python-dotenv>=1.0       # loads GEMINI_API_KEY etc. from .env
+pandas>=2.0              # reading question sets (csv/json) and writing results
+streamlit>=1.40          # web UI (app.py): upload documents and ask questions
+tqdm>=4.66               # progress bars for ingestion / batch runs
+kaggle>=1.6              # optional: download the competition dataset
+pytest>=8.0              # unit tests

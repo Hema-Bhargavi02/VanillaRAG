@@ -1,0 +1,8 @@
+# .streamlit/config.toml — Streamlit server settings for app.py: serve on localhost:8501 only.
+
+[server]
+port = 8501
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

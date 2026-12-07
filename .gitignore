@@ -1,0 +1,30 @@
+# .gitignore — keep secrets, local environments, caches and generated output out of git.
+# The real .env (with your API key) is NEVER committed; .env.example holds the dummy template.
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# python / local environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# test data: corpus documents and question sets are local only (keep the .gitkeep placeholders)
+data/corpus/*
+data/questions/*
+!data/corpus/.gitkeep
+!data/questions/.gitkeep
+
+# generated at runtime (rebuilt by `python -m rag ingest` / the UI)
+index/
+outputs/
+
+# editor / OS
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
